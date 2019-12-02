@@ -4,6 +4,10 @@ The following beam profiles measurements are taken at different distances from t
 
 `All profiles have been measured at 40 kV/50 mA and with 150 um Al filter`
 
+### 7 cm
+***
+![d=7cm](https://raw.githubusercontent.com/SiLab-Bonn/X-ray_machine/master/data/calibration/7cm/profile_7cm_30_30_1d5_2019-12-02_16-56-28.png?token=AEXBUGNYTQL4C33SUWCN34K55Z5CU)
+
 ### 8 cm
 ***
 ![d=8cm](https://raw.githubusercontent.com/SiLab-Bonn/X-ray_machine/master/data/calibration/8cm/profile_8cm_30_30_2_2019-11-28_16-01-58.png?token=AEXBUGOW3QH63ALLGPXPIZS55ZCRW)
