@@ -3,6 +3,8 @@ The X-ray machine consists of several sub-systems. The high voltage electronics 
 
 `PICTURE: overview`
 
+Figure 2: Machine overview
+
 ## Control panel
 
 ## X-ray cabinet
@@ -12,10 +14,24 @@ Cables can be fed through the cable tunnel on the left side, far away from the t
 
 `PICTURE: inside the cabinet`
 
+Figure 2: Cabinet
+
+### Alignment lasers
 The X-ray tube is fixed in a central position at the top of the cabinet (distance to the base plate: ?cm). It is intentionally tilted by 6° to compensate the angled beam ([see figure 2](https://github.com/SiLab-Bonn/X-ray_irradiation/wiki/Tube-parameters)).
 
-Two red laser pointers with line optics are mounted close to the tube and provide an almost parallax-free alignment cross in the beam center (+-1mm). Both lasers have been carefully adjusted in terms of translation and rotation to allow for precise DUT alignment independent of the distance to the X-ray tube.
-![Alignment lasers](lasers.png)
+Two red laser pointers with line optics are mounted close to the tube and provide an almost **parallax-free alignment cross in the beam center** (+-1mm). Both lasers have been carefully adjusted in terms of translation and rotation to allow for precise DUT alignment **independent of the distance** to the X-ray tube.
 
-A custom made collimator support has been mounted to primary beam output side of the tube assembly. It holds filter inserts into place and defines the minimum usable distance to the tube. All distance measurements are referenced to the bottom side of this assembly (see the 'zero' label).
-![Zero hight](zero.png)
+![Alignment lasers](lasers.png)
+Figure 3: Alignment lasers
+
+### Collimator support, filters
+A **collimator support** has been mounted on the primary beam output side of the tube assembly. It holds **filter inserts** into place and defines the **minimum usable distance** to the tube. All distance measurements are referenced to the bottom side of this assembly (see the **'zero' label**).
+
+![Zero hight](zero.jpg)
+Figure 4: Zero position
+
+Each beam output is protected by two independent shutters, the first (as seen in direction of the beam) is a electronically operated shutter (`link`) built into the tube housing and the second is a **mechanical roray shutter** integrated into the filter weheel. The rotary shutter is spring-loaded and in order to keep it open, the filter inserts themself press against this spring.
+
+**The following filters are availible:** (Al 150 um, Al 400 um, Cu 400 um). Usually the Al 150 um filter is used, since the machine is callibrated to this filter ([calibration procedure at CERN](https://espace.cern.ch/project-xrayese/_layouts/15/start.aspx#/Calibration/Forms/AllItems.aspx)).
+
+In case, the filter hast to be changed, losen the long set screw on the left of the collimator support, insert the filter with the narrow end first into the holder. While pressing it gently against the filter wheel, rotate the rotary shutter lever away from you until the filter slips into place. When you release the lever, it should stay in place. Make sure that the filter is fully inserted and then tighten the long set screw.

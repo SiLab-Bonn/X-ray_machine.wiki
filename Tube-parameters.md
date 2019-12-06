@@ -12,7 +12,7 @@ Figure 2: Schematic view of the dual beam output, both under an angle of 6°.
 ### Beam filters
 After the X-rays exit the Be windows of the tube, they pass a **filter wheel** and a **beam shutter** which are part of the tube housing. There are two sets of filters and shutters, one for the fine focus - and one for the line focus beam.
 The available filter positions are {'0' (no filter), Fe (15 um), Mn (25 um), V (15 um), Ni (15 um), Zr (75 um)}.
-Since the beam has been calibrated using an **external 150 um Al filter**, the following measurements are taken with the filter wheel **'0' position**.
+Since the beam has been calibrated using an **external 150 um Al filter**, the following measurements are taken with the filter wheel **'0' position**. A small back dot on the tube housing (blue circle in fig. 3) indicates the currentl selected filter wheel setting.
 
 ![shutters](shutters.png)
 Figure 3: Filter wheel and shutters
