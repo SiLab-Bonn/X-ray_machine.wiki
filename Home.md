@@ -24,14 +24,16 @@ Two red laser pointers with line optics are mounted close to the tube and provid
 ![Alignment lasers](lasers.png)
 Figure 3: Alignment lasers
 
+Another useful tool for beam alignment is a special X-ray fluorescence paper, which glows green in the presence of X-ray photons. As an example, it can therefore be used for visual cross-checks of the beam shape itself or its alignment in respect to the laser. Several sheets are available and they can be cut into shape if needed. The backside is sticky if the protection foil is peeled off.
+
 ### Collimator support, filters
 A **collimator support** has been mounted on the primary beam output side of the tube assembly. It holds **filter inserts** into place and defines the **minimum usable distance** to the tube. All distance measurements are referenced to the bottom side of this assembly (see the **'zero' label**).
 
-![Zero hight](zero.jpg)
+![Zero height](zero.jpg)
 Figure 4: Zero position
 
-Each beam output is protected by two independent shutters, the first (as seen in direction of the beam) is a electronically operated shutter (`link`) built into the tube housing and the second is a **mechanical roray shutter** integrated into the filter weheel. The rotary shutter is spring-loaded and in order to keep it open, the filter inserts themself press against this spring.
+Each beam output is protected by two independent shutters, the first (as seen in direction of the beam) is a electronically operated shutter (`link`) built into the tube housing and the second is a **mechanical rotary shutter** integrated into the filter wheel. The rotary shutter is spring-loaded and in order to keep it open, the filter inserts themselves press against this spring.
 
-**The following filters are availible:** (Al 150 um, Al 400 um, Cu 400 um). Usually the Al 150 um filter is used, since the machine is callibrated to this filter ([calibration procedure at CERN](https://espace.cern.ch/project-xrayese/_layouts/15/start.aspx#/Calibration/Forms/AllItems.aspx)).
+**The following filters are available:** (Al 150 um, Al 400 um, Cu 400 um). Usually the Al 150 um filter is used, since the machine is calibrated to this filter ([calibration procedure at CERN](https://espace.cern.ch/project-xrayese/_layouts/15/start.aspx#/Calibration/Forms/AllItems.aspx)).
 
-In case, the filter hast to be changed, losen the long set screw on the left of the collimator support, insert the filter with the narrow end first into the holder. While pressing it gently against the filter wheel, rotate the rotary shutter lever away from you until the filter slips into place. When you release the lever, it should stay in place. Make sure that the filter is fully inserted and then tighten the long set screw.
+In case, the filter hast to be changed, loosen the long set screw on the left of the collimator support, insert the filter with the narrow end first into the holder. While pressing it gently against the filter wheel, rotate the rotary shutter lever away from you until the filter slips into place. When you release the lever, it should stay in place. Make sure that the filter is fully inserted and then tighten the long set screw.
