@@ -32,8 +32,8 @@ A **collimator support** has been mounted on the primary beam output side of the
 ![Zero height](zero.jpg)
 Figure 4: Zero position
 
-Each beam output is protected by two independent shutters, the first (as seen in direction of the beam) is a electronically operated shutter (`link`) built into the tube housing and the second is a **mechanical rotary shutter** integrated into the filter wheel. The rotary shutter is spring-loaded and in order to keep it open, the filter inserts themselves press against this spring.
+Each beam output is protected by two independent shutters, the first (as seen in direction of the beam) is a electronically operated shutter (`link`) built into the tube housing and the second is a **mechanical rotary shutter** (also see [here](https://github.com/SiLab-Bonn/X-ray_machine/wiki/Tube-parameters#beam-filters)) integrated into the filter wheel. The rotary shutter is spring-loaded and in order to keep it open, the filter inserts themselves press against this spring.
 
 **The following filters are available:** (Al 150 um, Al 400 um, Cu 400 um). Usually the Al 150 um filter is used, since the machine is calibrated to this filter ([calibration procedure at CERN](https://espace.cern.ch/project-xrayese/_layouts/15/start.aspx#/Calibration/Forms/AllItems.aspx)).
 
-In case, the filter hast to be changed, loosen the long set screw on the left of the collimator support, insert the filter with the narrow end first into the holder. While pressing it gently against the filter wheel, rotate the rotary shutter lever away from you until the filter slips into place. When you release the lever, it should stay in place. Make sure that the filter is fully inserted and then tighten the long set screw.
+In case, the filter has to be changed, loosen the long set screw on the left of the collimator support, insert the filter with the narrow end first into the holder. While pressing it gently against the filter wheel, rotate the rotary shutter lever away from you until the filter slips into place. When you release the lever, it should stay in place. Make sure that the filter is fully inserted and then tighten the long set screw.
