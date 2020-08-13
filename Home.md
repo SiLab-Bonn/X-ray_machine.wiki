@@ -1,5 +1,5 @@
 ## General
-The X-ray machine consists of several sub-systems. The high voltage electronics and control panel are mounted in the lower half of the machine. The cabinet volume for irradiation purposes is accessible via two large doors equipped with lead-glass windows.
+The X-ray irradiation machine of the SiLab consists of several sub-systems. The high voltage electronics and control panel are mounted in the lower half of the machine. The cabinet volume for irradiation purposes is accessible via two large doors equipped with lead-glass windows.
 
 ![Machine](cabinet.jpg)
 Figure 2: Machine overview
