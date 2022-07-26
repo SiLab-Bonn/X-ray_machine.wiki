@@ -19,7 +19,7 @@ The X-ray tube is fixed in a central position at the top of the cabinet (distanc
 
 Two red laser pointers with line optics are mounted close to the tube and provide an almost **parallax-free alignment cross in the beam center** (+-1mm). Both lasers have been carefully adjusted in terms of translation and rotation to allow for precise DUT alignment **independent of the distance** to the X-ray tube.
 
-<img src="lasers.jpg" width="800">
+<img src="lasers.png" width="800">
 Figure 3: Alignment lasers
 
 Another useful tool for beam alignment is a special X-ray fluorescence paper, which glows green in the presence of X-ray photons. As an example, it can therefore be used for visual cross-checks of the beam shape itself or its alignment in respect to the laser. Several sheets are available and they can be cut into shape if needed. The backside is sticky if the protection foil is peeled off.
