@@ -2,6 +2,7 @@
 The X-ray irradiation machine of the SiLab consists of several sub-systems. The high voltage electronics and control panel are mounted in the lower half of the machine. The cabinet volume for irradiation purposes is accessible via two large doors equipped with lead-glass windows.
 
 <img src="cabinet.jpg" width="800">
+
 Figure 2: Machine overview
 
 ## Control panel
@@ -12,6 +13,7 @@ Inside the cabinet a large solid aluminium base plate with M6 mounting holes can
 Cables can be fed through the cable tunnel on the left side, far away from the tube high voltage cables which are routed through a dedicated cable tunnel on the right side of the base plate.
 
 <img src="cabinet_inside.jpg" width="800">
+
 Figure 2: Cabinet
 
 ### Alignment lasers
@@ -20,6 +22,7 @@ The X-ray tube is fixed in a central position at the top of the cabinet (distanc
 Two red laser pointers with line optics are mounted close to the tube and provide an almost **parallax-free alignment cross in the beam center** (+-1mm). Both lasers have been carefully adjusted in terms of translation and rotation to allow for precise DUT alignment **independent of the distance** to the X-ray tube.
 
 <img src="lasers.png" width="800">
+
 Figure 3: Alignment lasers
 
 Another useful tool for beam alignment is a special X-ray fluorescence paper, which glows green in the presence of X-ray photons. As an example, it can therefore be used for visual cross-checks of the beam shape itself or its alignment in respect to the laser. Several sheets are available and they can be cut into shape if needed. The backside is sticky if the protection foil is peeled off.
@@ -28,6 +31,7 @@ Another useful tool for beam alignment is a special X-ray fluorescence paper, wh
 A **collimator support** has been mounted on the primary beam output side of the tube assembly. It holds **filter inserts** into place and defines the **minimum usable distance** to the tube. All distance measurements are referenced to the bottom side of this assembly (see the **'zero' label**).
 
 <img src="zero.jpg" width="800">
+
 Figure 4: Zero position
 
 Each beam output is protected by two independent shutters, the first (as seen in direction of the beam) is a electronically operated shutter (`link`) built into the tube housing and the second is a **mechanical rotary shutter** (also see [here](https://github.com/SiLab-Bonn/X-ray_machine/wiki/Tube-parameters#beam-filters)) integrated into the filter wheel. The rotary shutter is spring-loaded and in order to keep it open, the filter inserts themselves press against this spring.
