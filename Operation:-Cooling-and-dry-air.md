@@ -4,6 +4,8 @@ A temperature sensor is mounted to the cooling plate and provides precise temper
 
 The cooling plate is prepared to accommodate FE-I4-sized PCBs with 4 mounting holes spaced 10 cm apart vertically and horizontally. The top surface is flat and requires a DUT-specific custom made heat transfer block, which has to be provided by the user.
 
+A CAD drawing of the cooling plate can be found here: [Kühlplatte_130x110x15_für_Alurippen_v2.pdf](https://github.com/SiLab-Bonn/X-ray_machine/files/9191932/Kuhlplatte_130x110x15_fur_Alurippen_v2.pdf)
+
 ![Cooling plate and box](box.jpg)
 
 ## Dry air
