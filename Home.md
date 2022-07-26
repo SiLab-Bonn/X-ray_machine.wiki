@@ -2,6 +2,7 @@
 The X-ray irradiation machine of the SiLab consists of several sub-systems. The high voltage electronics and control panel are mounted in the lower half of the machine. The cabinet volume for irradiation purposes is accessible via two large doors equipped with lead-glass windows.
 
 ![Machine](cabinet.jpg)
+<img src="cabinet.jpg" width="800">
 Figure 2: Machine overview
 
 ## Control panel
@@ -11,7 +12,7 @@ The cabinet is sealed against radiation leakage and can be operated with closed 
 Inside the cabinet a large solid aluminium base plate with M6 mounting holes can be used to fix and align equipment like motor stages.
 Cables can be fed through the cable tunnel on the left side, far away from the tube high voltage cables which are routed through a dedicated cable tunnel on the right side of the base plate.
 
-![Cabinet](cabinet_inside.jpg)
+<img src="cabinet_inside.jpg" width="800">
 Figure 2: Cabinet
 
 ### Alignment lasers
@@ -27,7 +28,7 @@ Another useful tool for beam alignment is a special X-ray fluorescence paper, wh
 ### Collimator support, filters
 A **collimator support** has been mounted on the primary beam output side of the tube assembly. It holds **filter inserts** into place and defines the **minimum usable distance** to the tube. All distance measurements are referenced to the bottom side of this assembly (see the **'zero' label**).
 
-![Zero height](zero.jpg)
+<img src="zero.jpg" width="800">
 Figure 4: Zero position
 
 Each beam output is protected by two independent shutters, the first (as seen in direction of the beam) is a electronically operated shutter (`link`) built into the tube housing and the second is a **mechanical rotary shutter** (also see [here](https://github.com/SiLab-Bonn/X-ray_machine/wiki/Tube-parameters#beam-filters)) integrated into the filter wheel. The rotary shutter is spring-loaded and in order to keep it open, the filter inserts themselves press against this spring.
