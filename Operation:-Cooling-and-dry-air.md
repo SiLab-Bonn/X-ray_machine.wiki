@@ -6,7 +6,7 @@ The cooling plate is prepared to accommodate FE-I4-sized PCBs with 4 mounting ho
 
 A CAD drawing of the cooling plate can be found here: [Kühlplatte_130x110x15_für_Alurippen_v2.pdf](https://github.com/SiLab-Bonn/X-ray_machine/files/9191932/Kuhlplatte_130x110x15_fur_Alurippen_v2.pdf)
 
-![Cooling plate and box](box.jpg | width=800)
+![Cooling plate and box](box.jpg =800x)
 
 ## Dry air
 To prevent ice formation on the DUT or carrier PCB, the cooling plate can be placed in a sealed foam box. Two different sizes are available with approximate 15x15 cm² and 20x30 cm² and about 7 cm height. Both boxes are quipped with Polyimide windows (aka Kapton).
