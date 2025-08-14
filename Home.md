@@ -39,3 +39,7 @@ Each beam output is protected by two independent shutters, the first (as seen in
 **The following filters are available:** (Al 150 um, Al 400 um, Cu 400 um). Usually the Al 150 um filter is used, since the machine is calibrated to this filter ([calibration procedure at CERN](https://indico.cern.ch/event/956616/contributions/4068849/attachments/2126064/3579530/PIN_diode_calibration_2018.pdf)).
 
 In case, the filter has to be changed, loosen the long set screw on the left of the collimator support, insert the filter with the narrow end first into the holder. While pressing it gently against the filter wheel, rotate the rotary shutter lever away from you until the filter slips into place. When you release the lever, it should stay in place. Make sure that the filter is fully inserted and then tighten the long set screw.
+
+
+## Additional Links
+The ObeliX irradiation machine at CERN is very similar to our machine and well documented: [CERN EP-ESE-ME](https://ep-ese-me-xray.web.cern.ch).
